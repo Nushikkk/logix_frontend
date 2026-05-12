@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="52f9de53-701b-4b52-b101-40303d7b40ec" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/services/api.js" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="36hY8vi51w9IRD0QZRhtkePHq9o" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_MARK_IGNORED_FILES_AS_EXCLUDED&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Lenovo/IdeaProjects/image&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\HARUT_037\Desktop\Logix_frontend\public\images" />
+      <recent name="C:\Users\HARUT_037\Desktop\image\public\images" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\HARUT_037\Desktop\image-editor-frontend\src" />
+    </key>
+  </component>
+  <component name="RunManager" selected="npm.npm start">
+    <configuration name="Debug Application" type="JavascriptDebugType" uri="http://localhost:3000">
+      <method v="2" />
+    </configuration>
+    <configuration name="npm start" type="js.build_tools.npm">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="start" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="52f9de53-701b-4b52-b101-40303d7b40ec" name="Changes" comment="" />
+      <created>1765460117230</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1765460117230</updated>
+      <workItem from="1765460118521" duration="6407000" />
+      <workItem from="1765555792606" duration="8941000" />
+      <workItem from="1765796341242" duration="405000" />
+      <workItem from="1765796775460" duration="9000" />
+      <workItem from="1765933780524" duration="6449000" />
+      <workItem from="1765950242527" duration="2057000" />
+      <workItem from="1765971708194" duration="520000" />
+      <workItem from="1766100424719" duration="75000" />
+      <workItem from="1766114254694" duration="118000" />
+      <workItem from="1766425012441" duration="13000" />
+      <workItem from="1766425057433" duration="38000" />
+      <workItem from="1766425350001" duration="1038000" />
+      <workItem from="1766426666317" duration="1127000" />
+      <workItem from="1766470799962" duration="12880000" />
+      <workItem from="1766580544411" duration="7867000" />
+      <workItem from="1766631363610" duration="14048000" />
+      <workItem from="1766764821678" duration="2941000" />
+      <workItem from="1766811755503" duration="15142000" />
+      <workItem from="1766831321380" duration="2000" />
+      <workItem from="1766914209740" duration="1075000" />
+      <workItem from="1766933114426" duration="1366000" />
+      <workItem from="1766988492238" duration="8537000" />
+      <workItem from="1767103132035" duration="2554000" />
+      <workItem from="1767516882019" duration="7359000" />
+      <workItem from="1767541416697" duration="185000" />
+      <workItem from="1768701151132" duration="8537000" />
+      <workItem from="1768752612501" duration="3820000" />
+      <workItem from="1768896321143" duration="1367000" />
+      <workItem from="1770114105204" duration="6086000" />
+      <workItem from="1770122588937" duration="1558000" />
+      <workItem from="1770224548452" duration="2193000" />
+      <workItem from="1770394788278" duration="2682000" />
+      <workItem from="1770446090655" duration="11381000" />
+      <workItem from="1770534386893" duration="441000" />
+      <workItem from="1770535077443" duration="10000" />
+      <workItem from="1770800824049" duration="4432000" />
+      <workItem from="1770808924708" duration="865000" />
+      <workItem from="1770814071560" duration="2752000" />
+      <workItem from="1770965713265" duration="2832000" />
+      <workItem from="1770975878023" duration="9104000" />
+      <workItem from="1771074972956" duration="9584000" />
+      <workItem from="1771124801489" duration="13996000" />
+      <workItem from="1773559942637" duration="12487000" />
+      <workItem from="1773577344074" duration="5237000" />
+      <workItem from="1773678874244" duration="3525000" />
+      <workItem from="1773711612791" duration="620000" />
+      <workItem from="1773836617896" duration="6399000" />
+      <workItem from="1773843443504" duration="9438000" />
+      <workItem from="1773895537635" duration="7000" />
+      <workItem from="1773937980472" duration="33000" />
+      <workItem from="1774090565591" duration="7530000" />
+      <workItem from="1774182280712" duration="27000" />
+      <workItem from="1774182530462" duration="613000" />
+      <workItem from="1774269144559" duration="606000" />
+      <workItem from="1774278838877" duration="1000" />
+      <workItem from="1774368916041" duration="643000" />
+      <workItem from="1774416550536" duration="9696000" />
+      <workItem from="1774433513970" duration="12380000" />
+      <workItem from="1774523143751" duration="5263000" />
+      <workItem from="1774536052029" duration="3836000" />
+      <workItem from="1774616702851" duration="15000" />
+      <workItem from="1774720960928" duration="570000" />
+      <workItem from="1774760010038" duration="126000" />
+      <workItem from="1774760184211" duration="150000" />
+      <workItem from="1774760393727" duration="3029000" />
+      <workItem from="1774764702830" duration="1873000" />
+      <workItem from="1775134236855" duration="3572000" />
+      <workItem from="1775269565444" duration="7842000" />
+      <workItem from="1775302174360" duration="5268000" />
+      <workItem from="1775310334108" duration="12000" />
+      <workItem from="1775398892141" duration="10000" />
+      <workItem from="1775574438481" duration="50000" />
+      <workItem from="1775574787774" duration="198000" />
+      <workItem from="1775578293297" duration="1570000" />
+      <workItem from="1775631377541" duration="604000" />
+      <workItem from="1775631998322" duration="26000" />
+      <workItem from="1776432549210" duration="305000" />
+      <workItem from="1776964568317" duration="595000" />
+      <workItem from="1777303148665" duration="61000" />
+      <workItem from="1777307841384" duration="3078000" />
+      <workItem from="1777400878890" duration="1995000" />
+      <workItem from="1777692837073" duration="3691000" />
+      <workItem from="1777697661326" duration="5000" />
+      <workItem from="1777697719717" duration="1112000" />
+      <workItem from="1777770116770" duration="108000" />
+      <workItem from="1777771193842" duration="69000" />
+      <workItem from="1777775406132" duration="207000" />
+      <workItem from="1777877016781" duration="11839000" />
+      <workItem from="1777893873218" duration="28000" />
+      <workItem from="1777894549842" duration="4094000" />
+      <workItem from="1778059541726" duration="14000" />
+      <workItem from="1778062368558" duration="214000" />
+      <workItem from="1778071347304" duration="73000" />
+      <workItem from="1778073325655" duration="207000" />
+      <workItem from="1778073580254" duration="62000" />
+      <workItem from="1778155683741" duration="5278000" />
+    </task>
+    <task id="LOCAL-00027" summary="Created About Us page.">
+      <created>1771085460897</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1771085460897</updated>
+    </task>
+    <task id="LOCAL-00028" summary="Created About Us page.">
+      <created>1771085471103</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1771085471103</updated>
+    </task>
+    <task id="LOCAL-00029" summary="Added new colors for searching.">
+      <created>1771128005274</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1771128005274</updated>
+    </task>
+    <task id="LOCAL-00030" summary="Bugs fix">
+      <created>1771130143093</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1771130143093</updated>
+    </task>
+    <task id="LOCAL-00031" summary="Bugs fix">
+      <created>1773500057346</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1773500057346</updated>
+    </task>
+    <task id="LOCAL-00032" summary="Bugs fix">
+      <created>1773502089916</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1773502089916</updated>
+    </task>
+    <task id="LOCAL-00033" summary="Bugs fix">
+      <created>1773505476961</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1773505476961</updated>
+    </task>
+    <task id="LOCAL-00034" summary="Bugs fix">
+      <created>1773571091002</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1773571091002</updated>
+    </task>
+    <task id="LOCAL-00035" summary="Bugs fix">
+      <created>1773573650352</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1773573650352</updated>
+    </task>
+    <task id="LOCAL-00036" summary="Bugs fix">
+      <created>1773687253930</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1773687253930</updated>
+    </task>
+    <task id="LOCAL-00037" summary="Bugs fix">
+      <created>1773839910398</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1773839910398</updated>
+    </task>
+    <task id="LOCAL-00038" summary="Bugs fix">
+      <created>1773839918263</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1773839918263</updated>
+    </task>
+    <task id="LOCAL-00039" summary="Bugs fix">
+      <created>1773840703393</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1773840703394</updated>
+    </task>
+    <task id="LOCAL-00040" summary="Bugs fix">
+      <created>1773847506725</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1773847506725</updated>
+    </task>
+    <task id="LOCAL-00041" summary="Bugs fix">
+      <created>1773850171331</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1773850171331</updated>
+    </task>
+    <task id="LOCAL-00042" summary="Bugs fix">
+      <created>1774098150787</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1774098150787</updated>
+    </task>
+    <task id="LOCAL-00043" summary="Bugs fix">
+      <created>1774182300098</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1774182300098</updated>
+    </task>
+    <task id="LOCAL-00044" summary="Added logic for browse popular logos.">
+      <created>1774419839503</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1774419839503</updated>
+    </task>
+    <task id="LOCAL-00045" summary="Added logic for editing logos.">
+      <created>1774436787736</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1774436787736</updated>
+    </task>
+    <task id="LOCAL-00046" summary="Added logic for editing logos.">
+      <created>1774441546228</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1774441546228</updated>
+    </task>
+    <task id="LOCAL-00047" summary="Bug fix.">
+      <created>1774536250997</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1774536250997</updated>
+    </task>
+    <task id="LOCAL-00048" summary="Bug fix.">
+      <created>1774616711746</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1774616711746</updated>
+    </task>
+    <task id="LOCAL-00049" summary="Bug fix.">
+      <created>1774760317121</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1774760317121</updated>
+    </task>
+    <task id="LOCAL-00050" summary="Bug fix.">
+      <created>1774760651773</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1774760651773</updated>
+    </task>
+    <task id="LOCAL-00051" summary="Bug fix.">
+      <created>1774760659533</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1774760659533</updated>
+    </task>
+    <task id="LOCAL-00052" summary="Bug fix.">
+      <created>1774763437669</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1774763437669</updated>
+    </task>
+    <task id="LOCAL-00053" summary="Bug fix.">
+      <created>1774765722705</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1774765722706</updated>
+    </task>
+    <task id="LOCAL-00054" summary="Bug fix.">
+      <created>1774766327373</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1774766327373</updated>
+    </task>
+    <task id="LOCAL-00055" summary="Bug fix.">
+      <created>1775128663720</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1775128663721</updated>
+    </task>
+    <task id="LOCAL-00056" summary="Bug fix.">
+      <created>1775130034208</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1775130034208</updated>
+    </task>
+    <task id="LOCAL-00057" summary="Bug fix.">
+      <created>1775130606966</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1775130606966</updated>
+    </task>
+    <task id="LOCAL-00058" summary="Bug fix.">
+      <created>1775137237791</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1775137237792</updated>
+    </task>
+    <task id="LOCAL-00059" summary="Bug fix.">
+      <created>1775274569536</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1775274569536</updated>
+    </task>
+    <task id="LOCAL-00060" summary="Bug fix.">
+      <created>1775310340295</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1775310340295</updated>
+    </task>
+    <task id="LOCAL-00061" summary="Bug fix.">
+      <created>1777310778690</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1777310778691</updated>
+    </task>
+    <task id="LOCAL-00062" summary="Bug fix.">
+      <created>1777401161936</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1777401161936</updated>
+    </task>
+    <task id="LOCAL-00063" summary="Bug fix.">
+      <created>1777403983164</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1777403983165</updated>
+    </task>
+    <task id="LOCAL-00064" summary="Bug fix.">
+      <created>1777694705924</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1777694705924</updated>
+    </task>
+    <task id="LOCAL-00065" summary="Bug fix.">
+      <created>1777695052892</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1777695052892</updated>
+    </task>
+    <task id="LOCAL-00066" summary="Bug fix.">
+      <created>1777697590596</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1777697590597</updated>
+    </task>
+    <task id="LOCAL-00067" summary="Bug fix.">
+      <created>1777698833000</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1777698833000</updated>
+    </task>
+    <task id="LOCAL-00068" summary="Bug fix.">
+      <created>1777775609514</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1777775609515</updated>
+    </task>
+    <task id="LOCAL-00069" summary="Bug fix.">
+      <created>1777886368239</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1777886368239</updated>
+    </task>
+    <task id="LOCAL-00070" summary="Bug fix.">
+      <created>1777889049609</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1777889049609</updated>
+    </task>
+    <task id="LOCAL-00071" summary="Bug fix.">
+      <created>1777890815978</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1777890815978</updated>
+    </task>
+    <task id="LOCAL-00072" summary="Bug fix.">
+      <created>1777892757787</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1777892757787</updated>
+    </task>
+    <task id="LOCAL-00073" summary="Bug fix.">
+      <created>1778156701291</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1778156701292</updated>
+    </task>
+    <task id="LOCAL-00074" summary="Bug fix.">
+      <created>1778160068092</created>
+      <option name="number" value="00074" />
+      <option name="presentableId" value="LOCAL-00074" />
+      <option name="project" value="LOCAL" />
+      <updated>1778160068092</updated>
+    </task>
+    <task id="LOCAL-00075" summary="Bug fix.">
+      <created>1778161393710</created>
+      <option name="number" value="00075" />
+      <option name="presentableId" value="LOCAL-00075" />
+      <option name="project" value="LOCAL" />
+      <updated>1778161393710</updated>
+    </task>
+    <option name="localTasksCounter" value="76" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="first commit" />
+    <MESSAGE value="updated logic for image editor" />
+    <MESSAGE value="Created login, signup and home pages" />
+    <MESSAGE value="Created verify page" />
+    <MESSAGE value="Updated Login page and JWT token generating" />
+    <MESSAGE value="Added Logo edit functionality and EditPage.js" />
+    <MESSAGE value="Created page for adding logo" />
+    <MESSAGE value="Fixe bugs" />
+    <MESSAGE value="Created LogosPage.js for searching logos" />
+    <MESSAGE value="Added logic for  saving logos." />
+    <MESSAGE value="Created new page for saving logos." />
+    <MESSAGE value="Bugs fix." />
+    <MESSAGE value="Created About Us page." />
+    <MESSAGE value="Added new colors for searching." />
+    <MESSAGE value="Bugs fix" />
+    <MESSAGE value="Added logic for browse popular logos." />
+    <MESSAGE value="Added logic for editing logos." />
+    <MESSAGE value="Bug fix." />
+    <option name="LAST_COMMIT_MESSAGE" value="Bug fix." />
+  </component>
+</project>

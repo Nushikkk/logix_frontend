@@ -1,0 +1,22 @@
+Index: package-lock.json
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/package-lock.json b/package-lock.json
+--- a/package-lock.json	(revision d7e0052081f158a791f252e9f137a91a22de0c4f)
++++ b/package-lock.json	(date 1777826038387)
+@@ -1,11 +1,11 @@
+ {
+-  "name": "image-editor-frontend",
++  "name": "Logix_frontend",
+   "version": "0.1.0",
+   "lockfileVersion": 3,
+   "requires": true,
+   "packages": {
+     "": {
+-      "name": "image-editor-frontend",
++      "name": "Logix_frontend",
+       "version": "0.1.0",
+       "dependencies": {
+         "@emotion/react": "^11.14.0",
